@@ -56,12 +56,17 @@ Creator of developer tooling available globally in the GitHub Actions Marketplac
 
 ---
 
-### 🌐 Open-Source Contributions (Merged Upstream)
+### Open-Source Contributions (Merged Upstream)
 
 Upstream merged contributions into popular open-source projects and developer ecosystems:
 
 | Project | Organization / Maintainer | Merged Pull Request | Focus Area | Status |
 | :--- | :--- | :--- | :--- | :-: |
+| **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [deniscerri](https://github.com/deniscerri) | [PR #1481](https://github.com/deniscerri/ytdlnis/pull/1481): `feat(settings): support English query fallback and bilingual match in settings search` | Settings Search & Localization | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white) |
+| **[redis-py](https://github.com/redis/redis-py)** | [redis](https://github.com/redis) | [PR #4425](https://github.com/redis/redis-py/pull/4425): `perf(utils): optimize @deprecated_args and @experimental_args fast path (#4423)` | Python Performance & Decorators | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white) |
+| **[BLAST](https://github.com/rayzien/BLAST)** | [rayzien](https://github.com/rayzien) | [PR #1](https://github.com/rayzien/BLAST/pull/1): `v1.3.0: Experimental Advanced Settings, Identity Protection Guard & Credit Quota System` | Security & Quota Systems | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white) |
+| **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [deniscerri](https://github.com/deniscerri) | [PR #1386](https://github.com/deniscerri/ytdlnis/pull/1386): `feat: add sort by Author, Duration, Title, and Date in download card (fixes #1375, #1369)` | Android UI & Sorting | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white) |
+| **[funes](https://github.com/huggingface/funes)** | [huggingface](https://github.com/huggingface) | [PR #166](https://github.com/huggingface/funes/pull/166): `fix: delete unredacted Lance fragments during scrub` | Data Privacy & Storage | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white) |
 | **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [deniscerri](https://github.com/deniscerri) | [PR #1368](https://github.com/deniscerri/ytdlnis/pull/1368): `feat: configurable history card quick action` | Android UI & Quick Actions | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white) |
 | **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [deniscerri](https://github.com/deniscerri) | [PR #1366](https://github.com/deniscerri/ytdlnis/pull/1366): `feat: independent preferred format size for audio` | Audio Preferences & Core Engine | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white) |
 | **[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** | [freeCodeCamp](https://github.com/freeCodeCamp) | [PR #70236](https://github.com/freeCodeCamp/freeCodeCamp/pull/70236): `fix(curriculum): fix punctuation in report card printer step 7` | Python Curriculum Quality | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=flat-square&logo=git&logoColor=white) |
