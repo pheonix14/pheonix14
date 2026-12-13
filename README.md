@@ -3,10 +3,11 @@
 <img src="assets/banner.gif" alt="pheonix14" width="100%" />
 
 <p align="center">
-  <a href="https://github.com/pheonix14?tab=followers"><img src="https://img.shields.io/github/followers/pheonix14?label=Follow&style=plastic&color=cc0000" alt="Follow" /></a>
-  <a href="https://github.com/sponsors/pheonix14"><img src="https://img.shields.io/badge/Sponsor-pheonix14-8957e5?style=plastic" alt="Sponsor" /></a>
-  <a href="https://github.com/marketplace?type=actions&query=pheonix14"><img src="https://img.shields.io/badge/Marketplace-Actions-333333?style=plastic" alt="Marketplace" /></a>
-  <a href="https://rayzien.github.io/rayzhub/"><img src="https://img.shields.io/badge/RayzHub-Custom%20Work-7cb518?style=plastic" alt="RayzHub" /></a>
+  <a href="https://github.com/pheonix14?tab=followers"><img src="https://img.shields.io/github/followers/pheonix14?label=Follow%20@pheonix14&style=for-the-badge&color=blueviolet" alt="Followers" /></a>
+  <a href="https://github.com/sponsors/pheonix14"><img src="https://img.shields.io/badge/Sponsor-Pheonix14-ff69b4?style=for-the-badge&logo=github-sponsors" alt="Sponsor" /></a>
+  <a href="https://github.com/marketplace?type=actions&query=pheonix14"><img src="https://img.shields.io/badge/Marketplace%20Publisher-Verified-10b981?style=for-the-badge&logo=githubactions" alt="Verified Publisher" /></a>
+  <a href="https://rayzien.github.io/rayzhub/"><img src="https://img.shields.io/badge/Status-Taking%20Custom%20Projects-00f2fe?style=for-the-badge" alt="Status" /></a>
+  <a href="https://rayzien.github.io/rayzhub/"><img src="https://img.shields.io/badge/Contact%20Me-RayzHub-00ff66?style=for-the-badge&logo=googlechrome&logoColor=000" alt="Contact Me" /></a>
 </p>
 
 </div>
