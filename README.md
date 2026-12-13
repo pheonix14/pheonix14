@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/banner.png" alt="Pheonix14 Banner" width="100%" />
+
 # Pheonix14
 
 **Desktop & Network Utilities | Self-Hosted Tools | GitHub Actions**
@@ -28,17 +30,21 @@ I build local utilities, self-hosted streaming scripts, Android launchers, and G
 
 ---
 
-### Projects
+### Featured Projects
 
-| Repository | Description | Key Stack |
-| :--- | :--- | :--- |
-| **[CPUGhost](https://github.com/pheonix14/cpughost)** | Headless dual-PC hotspot screen mirroring & virtual pen drive file sync (`scrcpy`-like, 100% free) | `Python` `Shell` |
-| **[GameGhost](https://github.com/rayzien/gameghost)** | PC-to-phone local game cast built on CPUGhost (by [rayzien](https://github.com/rayzien), WIP) | `Python` `Termux-X11` `Gaming` |
-| **[multriix-x](https://github.com/pheonix14/multriix-x)** | Local AI dev workspace with integrated code editor and mixture-of-agents setup | `Python` `Local AI` `Desktop` |
-| **[LiveDRIVE](https://github.com/pheonix14/LiveDRIVE)** | Encrypted web storage drive with zero-logging design | `HTML5` `Web` `Storage` |
-| **[Yimiter](https://github.com/pheonix14/Yimiter---Ram-Limiter-for-PC)** | Desktop RAM limiter utility for PC | `System Utility` `RAM Control` |
-| **[stoud](https://github.com/pheonix14/stoud)** | Self-hosted 24/7 YouTube/Twitch stream manager using Flask, FFmpeg, `yt-dlp`, and Google Drive HTTP range sharding | `Python` `Flask` `FFmpeg` |
-| **[Zero UI Launcher / ZeroOne](https://github.com/pheonix14/Zero-Android-Gaming-Ui-launcher)** | Android launcher & ZeroOne desktop mode (PS5-style Game Mode with controller support, `aarch64` Linux terminal, 2-finger click menu, -40% pop-up scaling) | `Android` `Java/Kotlin` `Linux aarch64` |
+<img src="assets/star-bullet.gif" width="20" height="20" align="absmiddle" /> **[CPUGhost](https://github.com/pheonix14/cpughost)**: Headless dual-PC hotspot screen mirroring & virtual pen drive file sync (`scrcpy`-like, 100% free) | `Python` `Shell`
+
+<img src="assets/star-bullet.gif" width="20" height="20" align="absmiddle" /> **[GameGhost](https://github.com/rayzien/gameghost)**: PC-to-phone local game cast built on CPUGhost (by [rayzien](https://github.com/rayzien), WIP) | `Python` `Termux-X11` `Gaming`
+
+<img src="assets/star-bullet.gif" width="20" height="20" align="absmiddle" /> **[multriix-x](https://github.com/pheonix14/multriix-x)**: Local AI dev workspace with integrated code editor and mixture-of-agents setup | `Python` `Local AI` `Desktop`
+
+<img src="assets/star-bullet.gif" width="20" height="20" align="absmiddle" /> **[LiveDRIVE](https://github.com/pheonix14/LiveDRIVE)**: Encrypted web storage drive with zero-logging design | `HTML5` `Web` `Storage`
+
+<img src="assets/star-bullet.gif" width="20" height="20" align="absmiddle" /> **[Yimiter](https://github.com/pheonix14/Yimiter---Ram-Limiter-for-PC)**: Desktop RAM limiter utility for PC | `System Utility` `RAM Control`
+
+<img src="assets/star-bullet.gif" width="20" height="20" align="absmiddle" /> **[stoud](https://github.com/pheonix14/stoud)**: Self-hosted 24/7 YouTube/Twitch stream manager using Flask, FFmpeg, `yt-dlp`, and Google Drive HTTP range sharding | `Python` `Flask` `FFmpeg`
+
+<img src="assets/star-bullet.gif" width="20" height="20" align="absmiddle" /> **[Zero UI Launcher / ZeroOne](https://github.com/pheonix14/Zero-Android-Gaming-Ui-launcher)**: Android launcher & ZeroOne desktop mode (PS5-style Game Mode with controller support, `aarch64` Linux terminal, 2-finger click menu, -40% pop-up scaling) | `Android` `Java/Kotlin` `Linux aarch64`
 
 ---
 
