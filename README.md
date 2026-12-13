@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.png" alt="pheonix14" width="100%" />
+<img src="assets/banner.gif" alt="pheonix14" width="100%" />
 
 <p align="center">
   <a href="https://github.com/pheonix14?tab=followers"><img src="https://img.shields.io/github/followers/pheonix14?label=Follow&style=plastic&color=cc0000" alt="Follow" /></a>
@@ -52,25 +52,19 @@ I build local desktop and network utilities, self-hosted streaming tools, Androi
 
 ---
 
-### Merged Upstream Contributions
+### Merged Contributions
 
-<img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** - [PR #1481](https://github.com/deniscerri/ytdlnis/pull/1481) ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white)
-
-<img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[redis-py](https://github.com/redis/redis-py)** - [PR #4425](https://github.com/redis/redis-py/pull/4425) ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white)
-
-<img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[BLAST](https://github.com/rayzien/BLAST)** - [PR #1](https://github.com/rayzien/BLAST/pull/1) ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white)
-
-<img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** - [PR #1386](https://github.com/deniscerri/ytdlnis/pull/1386) ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white)
-
-<img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[funes](https://github.com/huggingface/funes)** - [PR #166](https://github.com/huggingface/funes/pull/166) ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white)
-
-<img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** - [PR #1368](https://github.com/deniscerri/ytdlnis/pull/1368) ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white)
-
-<img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** - [PR #1366](https://github.com/deniscerri/ytdlnis/pull/1366) ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white)
-
-<img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** - [PR #70236](https://github.com/freeCodeCamp/freeCodeCamp/pull/70236) ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white)
-
-<img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[Lidarr-YouTube-Downloader](https://github.com/Angrido/Lidarr-YouTube-Downloader)** - [PR #92](https://github.com/Angrido/Lidarr-YouTube-Downloader/pull/92) ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white)
+| Project | PR | Status |
+| :--- | :--- | :-: |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [PR #1481](https://github.com/deniscerri/ytdlnis/pull/1481) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[redis-py](https://github.com/redis/redis-py)** | [PR #4425](https://github.com/redis/redis-py/pull/4425) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[BLAST](https://github.com/rayzien/BLAST)** | [PR #1](https://github.com/rayzien/BLAST/pull/1) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [PR #1386](https://github.com/deniscerri/ytdlnis/pull/1386) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[funes](https://github.com/huggingface/funes)** | [PR #166](https://github.com/huggingface/funes/pull/166) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [PR #1368](https://github.com/deniscerri/ytdlnis/pull/1368) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [PR #1366](https://github.com/deniscerri/ytdlnis/pull/1366) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** | [PR #70236](https://github.com/freeCodeCamp/freeCodeCamp/pull/70236) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[Lidarr-YouTube-Downloader](https://github.com/Angrido/Lidarr-YouTube-Downloader)** | [PR #92](https://github.com/Angrido/Lidarr-YouTube-Downloader/pull/92) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
 
 ---
 
