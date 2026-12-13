@@ -16,26 +16,23 @@
 
 ### About Me
 
+> *"Built for fun and for simplification of life. Zero logging, anti-detect engines, high-performance tooling."*
+
 I build local desktop and network utilities, self-hosted streaming tools, Android launchers, and GitHub Actions. Collaborating with [rayzien](https://github.com/rayzien) on [RayzHub](https://rayzien.github.io/rayzhub/) and [BLAST](https://github.com/rayzien/BLAST).
 
 ---
 
-<h3><img src="assets/star-bullet.gif" width="22" height="22" align="absmiddle" /> Featured Projects</h3>
+### Featured Projects
 
-<table align="center">
-  <tr>
-    <td align="center"><a href="https://github.com/pheonix14/cpughost"><img src="assets/tiles/cpughost.png" width="190" alt="CPUGhost" /></a></td>
-    <td align="center"><a href="https://github.com/rayzien/gameghost"><img src="assets/tiles/gameghost.png" width="190" alt="GameGhost" /></a></td>
-    <td align="center"><a href="https://github.com/pheonix14/multriix-x"><img src="assets/tiles/multriix.png" width="190" alt="multriix-x" /></a></td>
-    <td align="center"><a href="https://github.com/pheonix14/LiveDRIVE"><img src="assets/tiles/livedrive.png" width="190" alt="LiveDRIVE" /></a></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="https://github.com/pheonix14/Yimiter---Ram-Limiter-for-PC"><img src="assets/tiles/yimiter.png" width="190" alt="Yimiter" /></a></td>
-    <td align="center"><a href="https://github.com/pheonix14/stoud"><img src="assets/tiles/stoud.png" width="190" alt="stoud" /></a></td>
-    <td align="center"><a href="https://github.com/pheonix14/Zero-Android-Gaming-Ui-launcher"><img src="assets/tiles/zeroone.png" width="190" alt="ZeroOne" /></a></td>
-    <td align="center"><a href="https://rayzien.github.io/rayzhub/"><img src="assets/tiles/rayzhub.png" width="190" alt="RayzHub" /></a></td>
-  </tr>
-</table>
+| Repository | Description | Key Stack |
+| :--- | :--- | :--- |
+| <img src="assets/star-bullet.gif" width="18" height="18" align="absmiddle" /> **[CPUGhost](https://github.com/pheonix14/cpughost)** | Headless dual-PC hotspot screen mirroring & virtual pen drive file sync (`scrcpy`-like, 100% free) | `Python` `Shell` |
+| <img src="assets/star-bullet.gif" width="18" height="18" align="absmiddle" /> **[GameGhost](https://github.com/rayzien/gameghost)** | PC-to-phone local game cast built on CPUGhost (by [rayzien](https://github.com/rayzien), WIP) | `Python` `Termux-X11` `Gaming` |
+| <img src="assets/star-bullet.gif" width="18" height="18" align="absmiddle" /> **[multriix-x](https://github.com/pheonix14/multriix-x)** | Local AI dev workspace with integrated code editor and mixture-of-agents setup | `Python` `Local AI` `Desktop` |
+| <img src="assets/star-bullet.gif" width="18" height="18" align="absmiddle" /> **[LiveDRIVE](https://github.com/pheonix14/LiveDRIVE)** | Encrypted web storage drive with zero-logging design | `HTML5` `Web` `Storage` |
+| <img src="assets/star-bullet.gif" width="18" height="18" align="absmiddle" /> **[Yimiter](https://github.com/pheonix14/Yimiter---Ram-Limiter-for-PC)** | Desktop RAM limiter utility for PC | `System Utility` `RAM Control` |
+| <img src="assets/star-bullet.gif" width="18" height="18" align="absmiddle" /> **[stoud](https://github.com/pheonix14/stoud)** | Self-hosted 24/7 YouTube/Twitch stream manager using Flask, FFmpeg, `yt-dlp`, and Google Drive HTTP range sharding | `Python` `Flask` `FFmpeg` |
+| <img src="assets/star-bullet.gif" width="18" height="18" align="absmiddle" /> **[Zero UI Launcher / ZeroOne](https://github.com/pheonix14/Zero-Android-Gaming-Ui-launcher)** | Android launcher & ZeroOne desktop mode (PS5-style Game Mode with controller support, `aarch64` Linux terminal, 2-finger click menu, -40% pop-up scaling) | `Android` `Java/Kotlin` `Linux aarch64` |
 
 ---
 
@@ -55,17 +52,17 @@ I build local desktop and network utilities, self-hosted streaming tools, Androi
 
 ### Merged Contributions
 
-| Project | PR | Status |
-| :--- | :--- | :-: |
-| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [PR #1481](https://github.com/deniscerri/ytdlnis/pull/1481) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
-| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[redis-py](https://github.com/redis/redis-py)** | [PR #4425](https://github.com/redis/redis-py/pull/4425) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
-| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[BLAST](https://github.com/rayzien/BLAST)** | [PR #1](https://github.com/rayzien/BLAST/pull/1) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
-| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [PR #1386](https://github.com/deniscerri/ytdlnis/pull/1386) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
-| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[funes](https://github.com/huggingface/funes)** | [PR #166](https://github.com/huggingface/funes/pull/166) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
-| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [PR #1368](https://github.com/deniscerri/ytdlnis/pull/1368) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
-| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [PR #1366](https://github.com/deniscerri/ytdlnis/pull/1366) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
-| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** | [PR #70236](https://github.com/freeCodeCamp/freeCodeCamp/pull/70236) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
-| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[Lidarr-YouTube-Downloader](https://github.com/Angrido/Lidarr-YouTube-Downloader)** | [PR #92](https://github.com/Angrido/Lidarr-YouTube-Downloader/pull/92) | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| Project | PR | What Was Changed | Status |
+| :--- | :--- | :--- | :-: |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [PR #1481](https://github.com/deniscerri/ytdlnis/pull/1481) | English query fallback and bilingual match in settings search | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[redis-py](https://github.com/redis/redis-py)** | [PR #4425](https://github.com/redis/redis-py/pull/4425) | Optimize `@deprecated_args` and `@experimental_args` fast path | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[BLAST](https://github.com/rayzien/BLAST)** | [PR #1](https://github.com/rayzien/BLAST/pull/1) | v1.3.0 experimental settings, identity protection guard & credit quota system | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [PR #1386](https://github.com/deniscerri/ytdlnis/pull/1386) | Sort by Author, Duration, Title, and Date in download card | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[funes](https://github.com/huggingface/funes)** | [PR #166](https://github.com/huggingface/funes/pull/166) | Delete unredacted Lance fragments during scrub | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [PR #1368](https://github.com/deniscerri/ytdlnis/pull/1368) | Configurable history card quick action | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[ytdlnis](https://github.com/deniscerri/ytdlnis)** | [PR #1366](https://github.com/deniscerri/ytdlnis/pull/1366) | Independent preferred format size for audio | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)** | [PR #70236](https://github.com/freeCodeCamp/freeCodeCamp/pull/70236) | Fix punctuation in report card printer step 7 | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
+| <img src="assets/flame-skull-bullet.png" width="18" height="18" align="absmiddle" /> **[Lidarr-YouTube-Downloader](https://github.com/Angrido/Lidarr-YouTube-Downloader)** | [PR #92](https://github.com/Angrido/Lidarr-YouTube-Downloader/pull/92) | Add Ntfy push notification support and UI integration | ![Merged](https://img.shields.io/badge/Merged-8957e5?style=plastic&logo=git&logoColor=white) |
 
 ---
 
