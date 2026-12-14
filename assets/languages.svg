@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="114" viewBox="0 0 320 114" role="img" aria-label="Languages">
+  <style>
+    .label { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; font-size: 12px; }
+    .name { font-weight: 600; fill: #e6edf3; }
+    .pct { font-weight: 400; fill: #8b949e; }
+    @media (prefers-color-scheme: light) {
+      .name { fill: #1f2328; }
+      .pct { fill: #656d76; }
+    }
+  </style>
+  <defs>
+    <clipPath id="bar-clip">
+      <rect x="0" y="0" width="320" height="8" rx="4" ry="4" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#bar-clip)">
+    <rect x="0.00" y="0" width="110.74" height="8" fill="#3572A5" /><rect x="112.74" y="0" width="78.83" height="8" fill="#e34c26" /><rect x="193.57" y="0" width="52.33" height="8" fill="#3178c6" /><rect x="247.89" y="0" width="29.31" height="8" fill="#f1e05a" /><rect x="279.21" y="0" width="16.16" height="8" fill="#3D6117" /><rect x="297.36" y="0" width="6.85" height="8" fill="#A97BFF" /><rect x="306.22" y="0" width="6.58" height="8" fill="#663399" /><rect x="314.80" y="0" width="5.20" height="8" fill="#ededed" />
+  </g>
+  <circle cx="4" cy="28" r="4" fill="#3572A5" /><text x="16" y="32" class="label"><tspan class="name">Python</tspan> <tspan class="pct">36.2%</tspan></text><circle cx="162" cy="28" r="4" fill="#e34c26" /><text x="174" y="32" class="label"><tspan class="name">HTML</tspan> <tspan class="pct">25.8%</tspan></text><circle cx="4" cy="51" r="4" fill="#3178c6" /><text x="16" y="55" class="label"><tspan class="name">TypeScript</tspan> <tspan class="pct">17.1%</tspan></text><circle cx="162" cy="51" r="4" fill="#f1e05a" /><text x="174" y="55" class="label"><tspan class="name">JavaScript</tspan> <tspan class="pct">9.6%</tspan></text><circle cx="4" cy="74" r="4" fill="#3D6117" /><text x="16" y="78" class="label"><tspan class="name">TeX</tspan> <tspan class="pct">5.3%</tspan></text><circle cx="162" cy="74" r="4" fill="#A97BFF" /><text x="174" y="78" class="label"><tspan class="name">Kotlin</tspan> <tspan class="pct">2.2%</tspan></text><circle cx="4" cy="97" r="4" fill="#663399" /><text x="16" y="101" class="label"><tspan class="name">CSS</tspan> <tspan class="pct">2.1%</tspan></text><circle cx="162" cy="97" r="4" fill="#ededed" /><text x="174" y="101" class="label"><tspan class="name">Other</tspan> <tspan class="pct">1.7%</tspan></text>
+</svg>

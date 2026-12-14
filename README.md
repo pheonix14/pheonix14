@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.gif" alt="pheonix14" width="100%" />
+<img src="assets/banner.jpg" alt="pheonix14" width="100%" />
 
 <p align="center">
   <a href="https://github.com/pheonix14?tab=followers"><img src="https://img.shields.io/github/followers/pheonix14?label=Follow%20@pheonix14&style=for-the-badge&color=blueviolet" alt="Followers" /></a>
@@ -66,23 +66,9 @@ I build local desktop and network utilities, self-hosted streaming tools, Androi
 
 ---
 
-<div align="center">
+### Languages
 
-### Developer Profile & Stack
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/pheonix14/rayz-glass-cards/main/rayz-glass-card.svg" alt="Pheonix14 Glass Card" width="650" />
-</p>
-
----
-
-### Achievement Radar
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/pheonix14/github-achievement-radar/main/achievement-radar.svg" alt="Pheonix14 Achievement Radar" width="600" />
-</p>
-
-</div>
+<img src="assets/languages.svg" alt="Languages" width="340" />
 
 ---
 
