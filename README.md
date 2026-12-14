@@ -66,9 +66,15 @@ I build local desktop and network utilities, self-hosted streaming tools, Androi
 
 ---
 
+<div align="center">
+
 ### Languages
 
-<img src="assets/languages.svg" alt="Languages" width="340" />
+<p align="center">
+  <img src="assets/languages.svg" alt="Languages" width="340" />
+</p>
+
+</div>
 
 ---
 
